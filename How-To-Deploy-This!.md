@@ -17,7 +17,7 @@ _**You need another (dummy) Telegram Account For This!**_
 
 ## Config Vars,
 
-- To Get `SESSION_NAME` ,
+- ### To Get `SESSION_NAME` ,
 <details>
     <summary><b>Get Session Name</b></summary>
 
@@ -28,7 +28,7 @@ _**You need another (dummy) Telegram Account For This!**_
 
 
 
-- To Get `BOT_TOKEN` ,
+- ### To Get `BOT_TOKEN` ,
 <details>
     <summary><b>Get Bot Token 🤖️</b></summary>
 
@@ -39,7 +39,7 @@ To Get Your Bot Token Go To **[@BotFather](https://t.me/BotFather)** . Then Send
 
 
 
-- To Get `API_ID` and `API_HASH` ,
+- ### To Get `API_ID` and `API_HASH` ,
 <details>
     <summary><b>Get Them</b></summary>
 
@@ -50,7 +50,7 @@ To Get `API_ID` and `API_HASH` Go To **[my.telegram.org](my.telegram.org)** . Lo
 
 
 
-- To Get `SUDO_USERS` ,
+- ### To Get `SUDO_USERS` ,
 <details>
     <summary><b>Sudo Users</b></summary>
 
