@@ -1,6 +1,9 @@
 # This Page Is Only For Heroku Users
 🙂️
 
+## Note!⚠️ ,
+_**You need another (dummy) Telegram Account For This!**_
+
 ## Let's Deploy,
 
 - **Click On Deploy To Heroku Button!👇️**   
@@ -19,7 +22,7 @@
     <summary><b>Get Session Name</b></summary>
 
 ### Pyrogram String Session
-<a href="https://replit.com/@IamHirusha/GetPyroSessionVC"><img src="https://img.shields.io/badge/Run-Repl.it-white?style=for-the-badge&logo=repl.it"></a> . Get API_ID and API_HASH [From Here](my.telegram.org)
+<a href="https://replit.com/@IamHirusha/GetPyroSessionVC"><img src="https://img.shields.io/badge/Run-Repl.it-white?style=for-the-badge&logo=repl.it"></a> . Get API_ID and API_HASH [From Here](my.telegram.org) . _**Use Your Dummy Account! (Another Telegram Account)**_
 
 </details>
 
@@ -41,7 +44,7 @@ To Get Your Bot Token Go To **[@BotFather](https://t.me/BotFather)** . Then Send
     <summary><b>Get Them</b></summary>
 
 ### API ID and API HASH
-To Get `API_ID` and `API_HASH` Go To **[my.telegram.org](my.telegram.org)** . Login with your **[Streamer Account]! .Then Create New App. That's it! Copy `API_ID` and `API_HASH` .
+To Get `API_ID` and `API_HASH` Go To **[my.telegram.org](my.telegram.org)** . Login with your **[Streamer Account]! .Then Create New App. That's it! Copy `API_ID` and `API_HASH` . _**Use Your Dummy Account! (Another Telegram Account)**_
 
 </details>
 
