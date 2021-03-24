@@ -15,9 +15,9 @@ _**You need another (dummy) Telegram Account For This!**_
 
 </details>
 
-## Config Vars,
+# Config Vars,
 
-- ### To Get `SESSION_NAME` ,
+ ## To Get `SESSION_NAME` ,
 <details>
     <summary><b>Get Session Name</b></summary>
 
@@ -28,29 +28,29 @@ _**You need another (dummy) Telegram Account For This!**_
 
 
 
-- ### To Get `BOT_TOKEN` ,
+ ## To Get `BOT_TOKEN` ,
 <details>
     <summary><b>Get Bot Token 🤖️</b></summary>
 
-### Bot Token 
+## Bot Token 
 To Get Your Bot Token Go To **[@BotFather](https://t.me/BotFather)** . Then Send `/newbot` command. Give a name to your bot. Then Give a username. After that you'll get a Token (HTTP API) from **[@BotFather](https://t.me/BotFather)** ; Copy It. It's Your `BOT_TOKEN` .
 
 </details>
 
 
 
-- ### To Get `API_ID` and `API_HASH` ,
+ ## To Get `API_ID` and `API_HASH` ,
 <details>
     <summary><b>Get Them</b></summary>
 
-### API ID and API HASH
+ ## API ID and API HASH
 To Get `API_ID` and `API_HASH` Go To **[my.telegram.org](my.telegram.org)** . Login with your **[Streamer Account]! .Then Create New App. That's it! Copy `API_ID` and `API_HASH` . _**Use Your Dummy Account! (Another Telegram Account)**_
 
 </details>
 
 
 
-- ### To Get `SUDO_USERS` ,
+ ## To Get `SUDO_USERS` ,
 <details>
     <summary><b>Sudo Users</b></summary>
 
