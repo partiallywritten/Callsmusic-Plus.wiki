@@ -19,7 +19,7 @@
     <summary><b>Get Session Name</b></summary>
 
 ### Pyrogram String Session
-<a href="https://replit.com/@IamHirusha/GetPyroSessionVC"><img src="https://img.shields.io/badge/Run-Repl.it-white?style=for-the-badge&logo=repl.it"></a> . Get API_ID and API_HASH [From Here]
+<a href="https://replit.com/@IamHirusha/GetPyroSessionVC"><img src="https://img.shields.io/badge/Run-Repl.it-white?style=for-the-badge&logo=repl.it"></a> . Get API_ID and API_HASH [From Here](my.telegram.org)
 
 </details>
 
@@ -52,7 +52,7 @@ To Get `API_ID` and `API_HASH` Go To **[my.telegram.org](my.telegram.org)** . Lo
     <summary><b>Sudo Users</b></summary>
 
 ### Sudo Users,
-SUDO USERS are Admins Everywhere! To Get Sudo user's ID Add **[@MissRoseBot](https://t.me/MissRoseBot) to your group. Then Reply To a message from Sudo user with `/id` command! . Rose will give you an id copy it!
+SUDO USERS are Admins Everywhere! To Get Sudo user's ID Add **[@MissRoseBot](https://t.me/MissRoseBot)** to your group. Then Reply To a message from Sudo user with `/id` command! . Rose will give you an id copy it!
 
 </details>
 
