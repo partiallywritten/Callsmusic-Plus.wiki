@@ -23,6 +23,8 @@
 
 </details>
 
+
+
 - To Get `BOT_TOKEN` ,
 <details>
     <summary><b>Get Bot Token 🤖️</b></summary>
@@ -31,6 +33,8 @@
 To Get Your Bot Token Go To **[@BotFather](https://t.me/BotFather)** . Then Send `/newbot` command. Give a name to your bot. Then Give a username. After that you'll get a Token (HTTP API) from **[@BotFather](https://t.me/BotFather)** ; Copy It. It's Your `BOT_TOKEN` .
 
 </details>
+
+
 
 - To Get `API_ID` and `API_HASH` ,
 <details>
@@ -41,6 +45,8 @@ To Get `API_ID` and `API_HASH` Go To **[my.telegram.org](my.telegram.org)** . Lo
 
 </details>
 
+
+
 - To Get `SUDO_USERS` ,
 <details>
     <summary><b>Sudo Users</b></summary>
@@ -49,6 +55,8 @@ To Get `API_ID` and `API_HASH` Go To **[my.telegram.org](my.telegram.org)** . Lo
 SUDO USERS are Admins Everywhere! To Get Sudo user's ID Add **[@MissRoseBot](https://t.me/MissRoseBot) to your group. Then Reply To a message from Sudo user with `/id` command! . Rose will give you an id copy it!
 
 </details>
+
+
 
 - `DURATION_LIMIT` is the max time limit for one song! (Minutes)
 Ex:- `180`
