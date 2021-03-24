@@ -11,7 +11,7 @@ _**You need another (dummy) Telegram Account For This!**_
     <summary><b>Deploy To Heroku</b></summary>
 
 ### Heroku
-[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/Itz-fork)
+[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/Itz-fork/yeah-my-man)
 
 </details>
 
