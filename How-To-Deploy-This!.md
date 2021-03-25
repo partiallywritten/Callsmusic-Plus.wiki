@@ -61,5 +61,7 @@ SUDO USERS are Admins Everywhere! To Get Sudo user's ID Add **[@MissRoseBot](htt
 
 
 
-- `DURATION_LIMIT` is the max time limit for one song! (Minutes)
-Ex:- `180`
+## `DURATION_LIMIT` ,
+This is the max time limit for a song! Write this in Minutes
+
+Ex:- `180` is 180 Minutes
