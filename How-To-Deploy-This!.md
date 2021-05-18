@@ -1,5 +1,4 @@
-# This Page Is Only For Heroku Users
-🙂️
+# Config Vars 🙂️
 
 ## Note!⚠️ ,
 _**You need another (dummy) Telegram Account For This!**_
