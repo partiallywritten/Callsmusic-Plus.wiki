@@ -55,4 +55,4 @@ python3 main.py
 ```
 
 
-**Note: All Informations are taken from google so if there is a mistake please open a issue :smile: **
+**Note: All Informations are taken from google so if there is a mistake please open a issue** :smile:
