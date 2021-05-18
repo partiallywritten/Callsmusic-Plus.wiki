@@ -4,3 +4,8 @@
 
 
 **Made with :heart: by [@NexaBotsUpdates](https://t.me/NexaBotsUpdates)**
+
+## Wiki Pages
+
+- **[Config Values](https://github.com/Itz-fork/Callsmusic-Plus/wiki/How-To-Deploy-This!)**
+- **[How to host thing in a PC](https://github.com/Itz-fork/Callsmusic-Plus/wiki/Install-On-Other-OS)**
