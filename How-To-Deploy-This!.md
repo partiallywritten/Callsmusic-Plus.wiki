@@ -21,7 +21,9 @@ _**You need another (dummy) Telegram Account For This!**_
     <summary><b>Get Session Name</b></summary>
 
 ### Pyrogram String Session
-<a href="https://replit.com/@IamHirusha/GetPyroSessionVC"><img src="https://img.shields.io/badge/Run-Repl.it-white?style=for-the-badge&logo=repl.it"></a> . Get API_ID and API_HASH [From Here](my.telegram.org) . _**Use Your Dummy Account! (Another Telegram Account)**_
+Get API_ID and API_HASH [From Here](my.telegram.org) . _**Use Your Dummy Account! (Another Telegram Account)**_
+
+<a href="https://replit.com/@IamHirusha/GetPyroSessionVC"><img src="https://img.shields.io/badge/Run-Repl.it-white?style=for-the-badge&logo=repl.it"></a>
 
 </details>
 
